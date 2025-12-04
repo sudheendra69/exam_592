@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pizza Order Form</title>
+    <style>
+	.heading{
+	font-size:24px;
+	font-family:Roboto;
+	padding:10px;	
+	}
+	label{
+	font-size:18px;
+	padding:5px;
+	margin:5px;
+	color:blue;
+	background-color:black;
+	}
+    </style>
+</head>
+<body>
+    <h2 class="heading">Pizza Order Form</h2>
+    <form>
+        <label>Your Name:</label>
+        <input type="text" name="username"><br><br>
+        <label>Select Pizza Size:</label><br>
+        <input type="radio" name="size"> Small<br>
+        <input type="radio" name="size"> Medium<br>
+        <input type="radio" name="size"> Large<br><br>
+        <label>Toppings:</label><br>
+        <input type="checkbox"> Cheese<br>
+        <input type="checkbox"> Olives<br>
+        <input type="checkbox"> Pepper<br><br>
+        <button name="submit" type="submit">Place Order</button>
+    </form>
+</body>
+</html>
